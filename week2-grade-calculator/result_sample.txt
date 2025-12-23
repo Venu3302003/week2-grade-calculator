@@ -1,0 +1,8 @@
+STUDENT GRADE CALCULATOR
+=======================
+venu | 88.3 | B
+arun | 81.3 | B
+
+Class Average: 84.8
+Highest Average: 88.3 (venu)
+Lowest Average: 81.3 (arun)
